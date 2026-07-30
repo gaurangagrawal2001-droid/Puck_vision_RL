@@ -1,0 +1,11 @@
+numpy
+opencv-python
+
+# Core Reinforcement Learning Framework
+gymnasium>=0.29.1
+
+# Standard Stable Baselines 3 (Bypasses Atari/ale-py dependencies)
+stable-baselines3>=2.3.2
+
+# Explicitly add TensorBoard support for logging
+tensorboard

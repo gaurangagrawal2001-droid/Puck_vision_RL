@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# Virtual environments
+venv/
+.venv/
+mazesolver/
+env/
+
+# Trained RL models (large binaries — regenerate via TRAIN_MODE=True, or share via Releases/Git LFS)
+controllers/vision_navigation_controller/*.zip
+
+# RL training logs
+controllers/vision_navigation_controller/ppo_tensorboard*/
+
+# Webots per-user project/perspective cache (machine-specific, auto-regenerated)
+worlds/.*.wbproj
+
+# Editor/OS cruft
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
